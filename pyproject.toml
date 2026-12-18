@@ -1,13 +1,14 @@
 [project]
 name = "chamados-de-suporte"
 version = "0.1.0"
-description = "Add your description here"
+description = "API REST de chamados de suporte com SQLite"
 readme = "README.md"
 authors = [
     { name = "erislaniojaco-lab", email = "erislanio.jaco@aluno.ufca.edu.br" }
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "flasgger>=0.9.7.1",
     "flask>=3.1.3",
 ]
 
